@@ -493,7 +493,10 @@ function layout(game, team) {
       <div class="panel-head">
         <a href="#/games" class="back">← Games</a>
         <h2>${esc(team.name)} ${game.location === 'away' ? '@' : 'vs'} ${esc(game.opponent)}</h2>
-        <a class="btn sm" href="#/game/${game.id}/box">Box score / Export →</a>
+        <span class="actions">
+          <a class="btn sm" href="#/game/${game.id}/auto">Auto-track (AI)</a>
+          <a class="btn sm" href="#/game/${game.id}/box">Box score / Export →</a>
+        </span>
       </div>
       <div class="mode-tabs">
         <button data-mode="nfhs">NFHS window</button>

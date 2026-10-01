@@ -6,12 +6,14 @@ import * as tracker from './views/tracker.js';
 import * as boxscore from './views/boxscore.js';
 import * as season from './views/season.js';
 import * as settings from './views/settings.js';
+import * as auto from './views/auto.js';
 
 const routes = [
   [/^#\/roster$/, roster, 'roster'],
   [/^#\/games$/, games, 'games'],
   [/^#\/game\/([\w]+)\/track$/, tracker, 'games'],
   [/^#\/game\/([\w]+)\/box$/, boxscore, 'games'],
+  [/^#\/game\/([\w]+)\/auto$/, auto, 'games'],
   [/^#\/season$/, season, 'season'],
   [/^#\/settings$/, settings, 'settings'],
 ];

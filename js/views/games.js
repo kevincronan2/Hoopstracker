@@ -35,7 +35,8 @@ export function render(el) {
                 <td><span class="pill ${g.status === 'final' ? 'ok' : g.status === 'in-progress' ? 'live' : ''}">${esc(g.status)}</span></td>
                 <td>${g.nfhsUrl ? `<a href="${esc(g.nfhsUrl)}" target="_blank" rel="noopener">NFHS ↗</a>` : '<span class="muted">—</span>'}</td>
                 <td class="row-actions">
-                  <a class="btn sm primary" href="#/game/${g.id}/track">Track</a>
+                  <a class="btn sm primary" href="#/game/${g.id}/auto">Auto-track (AI)</a>
+                  <a class="btn sm" href="#/game/${g.id}/track">Manual</a>
                   <a class="btn sm" href="#/game/${g.id}/box">Box score / Export</a>
                   <button class="btn sm ghost" data-edit="${g.id}">Edit</button>
                   <button class="btn sm ghost danger" data-del="${g.id}">Delete</button>
@@ -51,7 +52,7 @@ export function render(el) {
     const data = await gameForm('Add game');
     if (!data) return;
     const g = addGame(team.id, data);
-    location.hash = `#/game/${g.id}/track`;
+    location.hash = `#/game/${g.id}/auto`;
   };
   el.querySelectorAll('[data-edit]').forEach((b) => {
     b.onclick = async () => {
