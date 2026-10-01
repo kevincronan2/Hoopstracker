@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HoopsTracker</title>
+  <meta name="description" content="High-school basketball stat tracking from NFHS Network video, with MaxPreps export." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/games">🏀 HoopsTracker</a>
+    <nav class="tabs">
+      <a href="#/roster" data-tab="roster">Roster</a>
+      <a href="#/games" data-tab="games">Games</a>
+      <a href="#/season" data-tab="season">Season Stats</a>
+      <a href="#/settings" data-tab="settings">Settings</a>
+    </nav>
+    <div class="team-switch" id="team-switch"></div>
+  </header>
+  <main id="view"></main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

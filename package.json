@@ -1,0 +1,12 @@
+{
+  "name": "hoopstracker",
+  "version": "0.1.0",
+  "description": "Lightweight high-school basketball stat tracker for NFHS Network video, with MaxPreps export.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
